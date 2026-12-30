@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="manifest.open_in_tab" content="true" />
+    <title>Yomikata</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Yomikata</h1>
+      <form>
+        <label for="key" data-t="opt_key"></label>
+        <input id="key" type="password" autocomplete="off" spellcheck="false" required />
+        <p class="hint"><span data-t="opt_key_hint"></span> <a href="https://aistudio.google.com/api-keys" target="_blank" rel="noreferrer">AI Studio</a></p>
+        <label for="cap" data-t="opt_cap"></label>
+        <input id="cap" type="number" min="0.01" step="0.01" inputmode="decimal" required />
+        <p class="hint"><span data-t="opt_cap_hint"></span> <a href="https://aistudio.google.com/spend" target="_blank" rel="noreferrer">AI Studio</a></p>
+        <button type="submit" data-t="opt_save"></button>
+        <span id="saved" role="status"></span>
+      </form>
+      <h2 data-t="opt_usage"></h2>
+      <p id="usage"></p>
+      <h2 data-t="opt_cache"></h2>
+      <p><span id="count"></span> <button id="clear" type="button" data-t="opt_clear"></button></p>
+      <h2 data-t="opt_shortcut"></h2>
+      <p><span id="shortcut"></span> <button id="shortcuts" type="button" data-t="opt_change"></button></p>
+      <h2 data-t="opt_privacy"></h2>
+      <p data-t="opt_privacy_text"></p>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "name": "yomikata",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "description": "Pronunciation and image translation for Chrome, powered by your own Gemini API key.",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "build:e2e": "wxt build --mode e2e",
+    "typecheck": "wxt prepare && tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "npm run build:e2e && node e2e/run.mjs",
+    "dict": "node scripts/build-dict.mjs",
+    "check": "npm run typecheck && npm test && npm run build && npm run e2e",
+    "postinstall": "wxt prepare"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.12",
+    "fake-indexeddb": "^6.2.9",
+    "playwright": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2",
+    "wxt": "^0.21.5"
+  }
+}

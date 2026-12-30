@@ -1,0 +1,166 @@
+{
+  "description": {
+    "message": "Hear how English and Japanese are pronounced, with your own Gemini API key"
+  },
+  "menu": {
+    "message": "Pronounce with Yomikata"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "loading": {
+    "message": "Preparing…"
+  },
+  "settings": {
+    "message": "Open settings"
+  },
+  "as_japanese": {
+    "message": "Read as Japanese"
+  },
+  "play": {
+    "message": "Play"
+  },
+  "slow": {
+    "message": "Slow"
+  },
+  "word": {
+    "message": "Word"
+  },
+  "sentence": {
+    "message": "Sentence"
+  },
+  "used_here": {
+    "message": "used here"
+  },
+  "select_first": {
+    "message": "Select some text first."
+  },
+  "fallback_voice": {
+    "message": "Today's quota for the main voice is used up. This is the backup voice (Flash-Lite)."
+  },
+  "near_cap": {
+    "message": "You have used over 80% of this month's spending cap."
+  },
+  "note_accent_by_label": {
+    "message": "Trust the accent marks above; the voice may get the pitch wrong."
+  },
+  "note_not_in_dictionary": {
+    "message": "Not in the dictionary, so the reading may be wrong."
+  },
+  "note_sentence_only": {
+    "message": "This word has several pronunciations and is often misread alone, so only the sentence is played."
+  },
+  "note_reading_unsure": {
+    "message": "Could not confirm the reading; the voice may be wrong."
+  },
+  "error_no_key": {
+    "message": "No Gemini API key yet."
+  },
+  "error_no_cap": {
+    "message": "No monthly spending cap yet."
+  },
+  "error_cap_reached": {
+    "message": "This month's spending cap is reached, so nothing was sent."
+  },
+  "error_bad_key": {
+    "message": "Google rejected this API key."
+  },
+  "error_too_long": {
+    "message": "Too long. Select 600 characters or fewer."
+  },
+  "error_unsupported": {
+    "message": "Only English and Japanese are supported."
+  },
+  "error_needs_lang": {
+    "message": "Only Chinese characters, so the language is unclear."
+  },
+  "error_quota": {
+    "message": "Google's request quota is used up. Try again later."
+  },
+  "error_network": {
+    "message": "Could not reach Google. Check your connection and try again."
+  },
+  "error_api": {
+    "message": "Google returned an error. Please try again."
+  },
+  "opt_key": {
+    "message": "Gemini API key"
+  },
+  "opt_key_hint": {
+    "message": "Stored only on this computer. Get a key:"
+  },
+  "opt_cap": {
+    "message": "Monthly spending cap (USD)"
+  },
+  "opt_cap_hint": {
+    "message": "Calls stop at the cap. This is an estimate and Google's bill is what counts, so set a project cap too:"
+  },
+  "opt_save": {
+    "message": "Save"
+  },
+  "opt_saved": {
+    "message": "Saved"
+  },
+  "opt_usage": {
+    "message": "Spending this month"
+  },
+  "opt_cache": {
+    "message": "Saved audio"
+  },
+  "opt_clear": {
+    "message": "Clear"
+  },
+  "opt_shortcut": {
+    "message": "Shortcut"
+  },
+  "opt_change": {
+    "message": "Change"
+  },
+  "opt_no_shortcut": {
+    "message": "Not set"
+  },
+  "opt_privacy": {
+    "message": "Privacy"
+  },
+  "opt_privacy_text": {
+    "message": "When you ask for a pronunciation, the selected text and its sentence are sent to Google's Gemini API. Nothing else on the page is sent, and no other server is involved."
+  },
+  "waiting": {
+    "message": "Per-minute limit reached. Retrying in $SEC$ s.",
+    "placeholders": {
+      "sec": {
+        "content": "$1"
+      }
+    }
+  },
+  "base_form": {
+    "message": "base form $BASE$",
+    "placeholders": {
+      "base": {
+        "content": "$1"
+      }
+    }
+  },
+  "opt_usage_text": {
+    "message": "$MONTH$: about $USD$ of $CAP$ USD",
+    "placeholders": {
+      "month": {
+        "content": "$1"
+      },
+      "usd": {
+        "content": "$2"
+      },
+      "cap": {
+        "content": "$3"
+      }
+    }
+  },
+  "opt_cache_text": {
+    "message": "$N$ clips (up to 1,000, oldest removed first)",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  }
+}

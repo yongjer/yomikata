@@ -1,0 +1,166 @@
+{
+  "description": {
+    "message": "用你自己的 Gemini API key 聽英文、日文的正確讀音"
+  },
+  "menu": {
+    "message": "用 Yomikata 發音"
+  },
+  "close": {
+    "message": "關閉"
+  },
+  "loading": {
+    "message": "準備中…"
+  },
+  "settings": {
+    "message": "開啟設定"
+  },
+  "as_japanese": {
+    "message": "用日文唸"
+  },
+  "play": {
+    "message": "播放"
+  },
+  "slow": {
+    "message": "慢速"
+  },
+  "word": {
+    "message": "單字"
+  },
+  "sentence": {
+    "message": "整句"
+  },
+  "used_here": {
+    "message": "這一句用這個"
+  },
+  "select_first": {
+    "message": "請先反白要聽的文字。"
+  },
+  "fallback_voice": {
+    "message": "主要語音今天的額度用完了，現在用的是備援語音（Flash-Lite）。"
+  },
+  "near_cap": {
+    "message": "本月花費已超過上限的 80%。"
+  },
+  "note_accent_by_label": {
+    "message": "重音以上面的標示為準，語音的高低可能不準。"
+  },
+  "note_not_in_dictionary": {
+    "message": "字典裡沒有這個詞，讀音可能不準。"
+  },
+  "note_sentence_only": {
+    "message": "這個字有多種讀音，單獨唸容易出錯，所以只播整句。"
+  },
+  "note_reading_unsure": {
+    "message": "無法確認讀音，語音可能唸錯。"
+  },
+  "error_no_key": {
+    "message": "還沒設定 Gemini API key。"
+  },
+  "error_no_cap": {
+    "message": "還沒設定每月花費上限。"
+  },
+  "error_cap_reached": {
+    "message": "已達本月花費上限，所以沒有送出請求。"
+  },
+  "error_bad_key": {
+    "message": "Google 不接受這個 API key。"
+  },
+  "error_too_long": {
+    "message": "文字太長，請一次選 600 字以內。"
+  },
+  "error_unsupported": {
+    "message": "目前只支援英文和日文。"
+  },
+  "error_needs_lang": {
+    "message": "只有漢字，無法判斷是不是日文。"
+  },
+  "error_quota": {
+    "message": "Google 的呼叫額度用完了，請稍後再試。"
+  },
+  "error_network": {
+    "message": "連不上 Google，請檢查網路後再試。"
+  },
+  "error_api": {
+    "message": "Google 回傳錯誤，請再試一次。"
+  },
+  "opt_key": {
+    "message": "Gemini API key"
+  },
+  "opt_key_hint": {
+    "message": "只存在這台電腦。取得 key："
+  },
+  "opt_cap": {
+    "message": "每月花費上限（美元）"
+  },
+  "opt_cap_hint": {
+    "message": "到上限就停止呼叫。金額是估算，以 Google 帳單為準；建議也在這裡設定專案上限："
+  },
+  "opt_save": {
+    "message": "儲存"
+  },
+  "opt_saved": {
+    "message": "已儲存"
+  },
+  "opt_usage": {
+    "message": "本月花費"
+  },
+  "opt_cache": {
+    "message": "已存的音檔"
+  },
+  "opt_clear": {
+    "message": "清除"
+  },
+  "opt_shortcut": {
+    "message": "快捷鍵"
+  },
+  "opt_change": {
+    "message": "修改"
+  },
+  "opt_no_shortcut": {
+    "message": "尚未設定"
+  },
+  "opt_privacy": {
+    "message": "隱私"
+  },
+  "opt_privacy_text": {
+    "message": "你按下發音時，反白的文字和所在句子會送到 Google 的 Gemini API。其他網頁內容不會送出，也沒有其他伺服器。"
+  },
+  "waiting": {
+    "message": "每分鐘次數已滿，$SEC$ 秒後自動重試。",
+    "placeholders": {
+      "sec": {
+        "content": "$1"
+      }
+    }
+  },
+  "base_form": {
+    "message": "原形 $BASE$",
+    "placeholders": {
+      "base": {
+        "content": "$1"
+      }
+    }
+  },
+  "opt_usage_text": {
+    "message": "$MONTH$：約 $USD$ 美元，上限 $CAP$ 美元",
+    "placeholders": {
+      "month": {
+        "content": "$1"
+      },
+      "usd": {
+        "content": "$2"
+      },
+      "cap": {
+        "content": "$3"
+      }
+    }
+  },
+  "opt_cache_text": {
+    "message": "$N$ 段（最多 1,000 段，滿了先刪最舊的）",
+    "placeholders": {
+      "n": {
+        "content": "$1"
+      }
+    }
+  }
+}
